@@ -14,6 +14,7 @@ Education
 
 ##Student Tasks
 
+
  ##Attend Lectures
 -- Complete Assignments
 -- Submit Homework
